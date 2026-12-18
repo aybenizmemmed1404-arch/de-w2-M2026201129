@@ -1,0 +1,7 @@
+addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+dedup_customers,2143,2129,14,Təkrarlanan customer_id sətirləri silindi
+dedup_orders_exact,61474,61129,345,Tam dublikat sifariş sətirləri silindi
+drop_non_numeric_amount,61129,60953,176,Rəqəmə çevrilməyən amount (N/A) silindi
+drop_negative_amount,60953,60668,285,Mənfi məbləğli sətirlər silindi
+drop_future_dates,60668,58978,1690,2026-12-19 tarixindən sonrakı sifarişlər çıxarıldı
+drop_unmatched_orders,58978,58145,833,Müştəri cədvəlində tapılmayan sifarişlər çıxarıldı
